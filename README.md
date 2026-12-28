@@ -10,6 +10,10 @@ In Token Appearance, select a model from `modules/kars-curse-of-strahd/Unique/`.
 | Ireena Kolyana | 174 cm | 19,981 | `kars-curse-of-strahd:ireena-kolyana` |
 | Ismark Kolyanovich | 180 cm | 19,798 | `kars-curse-of-strahd:ismark-kolyanovich` |
 
+## Portraits
+
+In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG named for the character. Each portrait is a transparent 1800 x 2400 render of the corresponding miniature.
+
 Hand pose data from Microsoft's Mixed Reality Toolkit is covered by the [MIT notice](MRTK-LICENSE.md).
 
 Curse of Strahd Minis Pack is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
