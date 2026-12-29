@@ -9,7 +9,7 @@ In Token Appearance, select a model from `modules/kars-curse-of-strahd/Unique/` 
 | Strahd von Zarovich | 190 cm | 29,505 | `kars-curse-of-strahd:strahd-von-zarovich` |
 | Ireena Kolyana | 174 cm | 19,981 | `kars-curse-of-strahd:ireena-kolyana` |
 | Ismark Kolyanovich | 180 cm | 19,798 | `kars-curse-of-strahd:ismark-kolyanovich` |
-| Rouvy (Orc) | 185 cm | 19,788 | `kars-curse-of-strahd:rouvy` |
+| Rouvy (Orc) | 185 cm | 19,996 | `kars-curse-of-strahd:rouvy` |
 | Rouvy (Werewolf) | 220 cm | 19,913 | `kars-curse-of-strahd:rouvy-werewolf` |
 | Kael (Wizard) | 176 cm | 18,551 | `kars-curse-of-strahd:kael` |
 
