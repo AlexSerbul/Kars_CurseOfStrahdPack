@@ -10,7 +10,9 @@ Hooks.once('ready', () => {
       "rouvy": "Players/Rouvy.glb",
       "rouvy-idle": "Players/Rouvy.glb",
       "rouvy-werewolf": "Players/RouvyWolf.glb",
-      "rouvy-werewolf-idle": "Players/RouvyWolf.glb"
+      "rouvy-werewolf-idle": "Players/RouvyWolf.glb",
+      "kael": "Players/Kael.glb",
+      "kael-idle": "Players/Kael.glb"
     })
   }, 0)
 })

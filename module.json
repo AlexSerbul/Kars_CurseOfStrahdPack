@@ -1,8 +1,8 @@
 {
   "id": "kars-curse-of-strahd",
   "title": "Curse of Strahd Minis Pack",
-  "description": "Five miniatures with matching transparent portraits for Kars 3D Support. Includes both forms of Rouvy, Strahd, Ireena and Ismark.",
-  "version": "0.1.3",
+  "description": "Six miniatures with matching transparent portraits for Kars 3D Support. Includes Kael, both forms of Rouvy, Strahd, Ireena and Ismark.",
+  "version": "0.1.4",
   "compatibility": {
     "minimum": "14",
     "maximum": "14",
@@ -18,7 +18,7 @@
   ],
   "url": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack",
   "manifest": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/latest/download/module.json",
-  "download": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/download/v0.1.3/kars-curse-of-strahd.zip",
+  "download": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/download/v0.1.4/kars-curse-of-strahd.zip",
   "relationships": {
     "requires": [
       {
