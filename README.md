@@ -1,6 +1,6 @@
 # Curse of Strahd Minis Pack
 
-Install in Foundry VTT 14 through **Add-on Modules в†’ Install Module** using the [manifest](https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/latest/download/module.json). Enable [Kars 3D Support](https://github.com/AlexSerbul/Kars_3D_Support) 0.4.45 or later and this module in your world.
+Install in Foundry VTT 14 through **Add-on Modules then Install Module** using the [manifest](https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/latest/download/module.json). Enable [Kars 3D Support](https://github.com/AlexSerbul/Kars_3D_Support) 0.4.45 or later and this module in your world.
 
 In Token Appearance, select a model from `modules/kars-curse-of-strahd/Unique/` or `modules/kars-curse-of-strahd/Players/`. Leave the texture override blank. Each static model includes its painted textures and uses a shared height reference. Kars supplies the base. Each key also accepts the suffix `-idle`.
 
@@ -14,7 +14,7 @@ In Token Appearance, select a model from `modules/kars-curse-of-strahd/Unique/` 
 
 ## Portraits
 
-In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG for Strahd, Ireena or Ismark. Each portrait is a transparent 1800 x 2400 render of the corresponding miniature.
+In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG for the character and form. Each portrait is a transparent 1800 x 2400 render of the corresponding miniature.
 
 Hand pose data from Microsoft's Mixed Reality Toolkit is covered by the [MIT notice](MRTK-LICENSE.md).
 
