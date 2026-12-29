@@ -6,7 +6,11 @@ Hooks.once('ready', () => {
       "ireena-kolyana": "Unique/IreenaKolyana.glb",
       "ireena-kolyana-idle": "Unique/IreenaKolyana.glb",
       "ismark-kolyanovich": "Unique/IsmarkKolyanovich.glb",
-      "ismark-kolyanovich-idle": "Unique/IsmarkKolyanovich.glb"
+      "ismark-kolyanovich-idle": "Unique/IsmarkKolyanovich.glb",
+      "rouvy": "Players/Rouvy.glb",
+      "rouvy-idle": "Players/Rouvy.glb",
+      "rouvy-werewolf": "Players/RouvyWolf.glb",
+      "rouvy-werewolf-idle": "Players/RouvyWolf.glb"
     })
   }, 0)
 })
