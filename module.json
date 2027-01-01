@@ -1,8 +1,8 @@
 {
   "id": "kars-curse-of-strahd",
   "title": "Curse of Strahd Minis Pack",
-  "description": "15 painted miniatures and eight transparent portraits. Includes Lady Wachter, Strahd, Ireena, Ismark, Kael, both forms of Rouvy and eight Barovian zombies.",
-  "version": "0.1.8",
+  "description": "16 painted miniatures and nine transparent portraits. Includes Beatrix, Lady Wachter, Strahd, Ireena, Ismark, Kael, both forms of Rouvy and eight Barovian zombies.",
+  "version": "0.1.9",
   "compatibility": {
     "minimum": "14",
     "maximum": "14",
@@ -18,7 +18,7 @@
   ],
   "url": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack",
   "manifest": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/latest/download/module.json",
-  "download": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/download/v0.1.8/kars-curse-of-strahd.zip",
+  "download": "https://github.com/AlexSerbul/Kars_CurseOfStrahdPack/releases/download/v0.1.9/kars-curse-of-strahd.zip",
   "relationships": {
     "requires": [
       {
