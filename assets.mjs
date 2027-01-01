@@ -15,6 +15,8 @@ Hooks.once('ready', () => {
       "logan-idle": "Players/Logan.glb",
       "kael": "Players/Kael.glb",
       "kael-idle": "Players/Kael.glb",
+      "mr-bigglesworth": "Players/MrBigglesworth.glb",
+      "mr-bigglesworth-idle": "Players/MrBigglesworth.glb",
       "rouvy": "Players/Rouvy.glb",
       "rouvy-idle": "Players/Rouvy.glb",
       "rouvy-werewolf": "Players/RouvyWolf.glb",

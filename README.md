@@ -15,6 +15,7 @@ In Token Appearance, select a model from `modules/kars-curse-of-strahd/Unique/`,
 | Irdan (Large, including hair) | 192 cm | 29,653 | `kars-curse-of-strahd:irdan` |
 | Logan (barefoot) | 180 cm | 19,822 | `kars-curse-of-strahd:logan` |
 | Kael (Wizard) | 176 cm | 19,993 | `kars-curse-of-strahd:kael` |
+| Mr. Bigglesworth (seated, ear tips) | 40 cm | 9,772 | `kars-curse-of-strahd:mr-bigglesworth` |
 | Lady Wachter | 175 cm | 19,939 | `kars-curse-of-strahd:lady-wachter` |
 
 Logan has emissive eyes and scalp. The moving fire in the preview requires a separate effect.
@@ -25,7 +26,7 @@ Use the prefix `kars-curse-of-strahd:zombie-` followed by `hollow`, `warden`, `r
 
 ## Portraits
 
-In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG for the character and form. Eleven transparent 3:4 bust portraits cover the ten named figures and forms above plus Hollow.
+In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG for the character and form. Twelve transparent 3:4 bust portraits cover the eleven named figures and forms above plus Hollow.
 
 Hand pose data from Microsoft's Mixed Reality Toolkit is covered by the [MIT notice](MRTK-LICENSE.md).
 
