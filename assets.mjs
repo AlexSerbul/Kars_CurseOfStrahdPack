@@ -9,6 +9,8 @@ Hooks.once('ready', () => {
       "ismark-kolyanovich-idle": "Unique/IsmarkKolyanovich.glb",
       "beatrix": "Players/Beatrix.glb",
       "beatrix-idle": "Players/Beatrix.glb",
+      "irdan": "Players/Irdan.glb",
+      "irdan-idle": "Players/Irdan.glb",
       "logan": "Players/Logan.glb",
       "logan-idle": "Players/Logan.glb",
       "kael": "Players/Kael.glb",

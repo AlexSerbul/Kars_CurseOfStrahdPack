@@ -12,6 +12,7 @@ In Token Appearance, select a model from `modules/kars-curse-of-strahd/Unique/`,
 | Rouvy (Orc) | 185 cm | 19,994 | `kars-curse-of-strahd:rouvy` |
 | Rouvy (Werewolf) | 220 cm | 19,952 | `kars-curse-of-strahd:rouvy-werewolf` |
 | Beatrix (barefoot) | 170 cm | 19,975 | `kars-curse-of-strahd:beatrix` |
+| Irdan (Large, including hair) | 192 cm | 29,653 | `kars-curse-of-strahd:irdan` |
 | Logan (barefoot) | 180 cm | 19,822 | `kars-curse-of-strahd:logan` |
 | Kael (Wizard) | 176 cm | 19,993 | `kars-curse-of-strahd:kael` |
 | Lady Wachter | 175 cm | 19,939 | `kars-curse-of-strahd:lady-wachter` |
@@ -24,7 +25,7 @@ Use the prefix `kars-curse-of-strahd:zombie-` followed by `hollow`, `warden`, `r
 
 ## Portraits
 
-In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG for the character and form. Ten transparent full-length paintings cover the nine named figures and forms above plus Hollow.
+In the Foundry image picker, open `modules/kars-curse-of-strahd/Portraits/` and select the PNG for the character and form. Eleven transparent 3:4 bust portraits cover the ten named figures and forms above plus Hollow.
 
 Hand pose data from Microsoft's Mixed Reality Toolkit is covered by the [MIT notice](MRTK-LICENSE.md).
 
